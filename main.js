@@ -280,9 +280,10 @@ productButtonStyle.textContent = `
         align-items: center;
         justify-content: center;
         gap: 10px;
-        transform: translateY(15px);
-        opacity: 0;
+        transform: none;
+        opacity: 1;
         transition: 0.3s;
+         z-index: 2;
     }
 
     .product-card:hover .add-cart-btn,
@@ -317,18 +318,7 @@ productButtonStyle.textContent = `
         font-size: 13px;
     }
 
-    @media (max-width: 700px) {
-
-        .add-cart-btn {
-            position: static;
-            opacity: 1;
-            transform: none;
-            height: 38px;
-            margin-top: 10px;
-            font-size: 9px;
-            background: #111111;
-            color: white;
-        }
+    
 
     }
 
