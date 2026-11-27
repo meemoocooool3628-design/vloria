@@ -1,4 +1,3 @@
-/* =========================================
    VLORIA - PRODUCTS DATA
 ========================================= */
 
@@ -316,10 +315,6 @@ productButtonStyle.textContent = `
 
     .no-products-message p {
         font-size: 13px;
-    }
-
-    
-
     }
 
 `;
